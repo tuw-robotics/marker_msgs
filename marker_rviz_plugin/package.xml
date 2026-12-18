@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>marker_rviz_plugin</name>
+  <version>0.1.0</version>
+  <description>The marker_rviz_plugin package contains RViz2 plugins to visualize messages of the marker_msgs package.</description>
+  <maintainer email="markus.bader@tuwien.ac.at">Markus Bader</maintainer>
+  <license>BSD-3-Clause</license>
+
+  <url type="repository">https://github.com/tuw-robotics/marker_rviz_plugins</url>
+  <author>Markus Bader</author>
+  <author>Lukas Pfeifhofer</author>
+  <author>Markus Macsek</author>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>ament_index_cpp</depend>
+  <depend>marker_msgs</depend>
+  <depend>pluginlib</depend>
+  <depend>rviz_common</depend>
+  <depend>rviz_ogre_vendor</depend>
+  <depend>rviz_rendering</depend>
+
+  <!-- demo script -->
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>tf2_ros</exec_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

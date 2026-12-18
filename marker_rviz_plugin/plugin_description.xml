@@ -1,0 +1,26 @@
+<library path="marker_rviz_plugin">
+  <class name="marker_rviz_plugin/MarkerDetection"
+         type="marker_rviz_plugin::MarkerDetectionDisplay"
+         base_class_type="rviz_common::Display">
+    <description>
+      Displays position and orientation of fiducials from marker_msgs/MarkerDetection messages.
+    </description>
+    <message_type>marker_msgs/msg/MarkerDetection</message_type>
+  </class>
+  <class name="marker_rviz_plugin/MarkerWithCovariance"
+         type="marker_rviz_plugin::MarkerWithCovarianceDisplay"
+         base_class_type="rviz_common::Display">
+    <description>
+      Displays position, orientation and variance of single marker from marker_msgs/MarkerWithCovarianceStamped messages.
+    </description>
+    <message_type>marker_msgs/msg/MarkerWithCovarianceStamped</message_type>
+  </class>
+  <class name="marker_rviz_plugin/MarkerWithCovarianceArray"
+         type="marker_rviz_plugin::MarkerWithCovarianceArrayDisplay"
+         base_class_type="rviz_common::Display">
+    <description>
+      Displays position, orientation and variance of multiple marker from marker_msgs/MarkerWithCovarianceArray messages.
+    </description>
+    <message_type>marker_msgs/msg/MarkerWithCovarianceArray</message_type>
+  </class>
+</library>
