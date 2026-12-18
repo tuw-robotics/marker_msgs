@@ -1,0 +1,48 @@
+# Marker map of the 1.80 m x 3.00 m playground at TU Wien used in the lecture
+# Introduction to Mobile Robotics (IMR)
+# The markers are mounted on the outside of the walls, 5 cm beyond the playing area,
+# so the marker centres span x = +-1.55 m and y = +-0.95 m.
+#
+# frame_id: frame the marker poses are given in
+# covariance: default covariance of all markers (optional, default zero), either 6 values
+#             (diagonal: variances of x, y, z [m^2], roll, pitch, yaw [rad^2]) or 36 values
+#             (full 6x6 matrix, row-major). A marker can override it with its own covariance: [...]
+#
+# per marker:
+#   id:   marker id
+#   x, y: position of the marker centre [m]
+#   z:    height of the marker centre above the ground [m]
+#   roll, pitch: optional rotation about x and y [rad], default 0 (R = Rz(yaw) * Ry(pitch) * Rx(roll))
+#   yaw:  direction the marker face points to [rad]
+#         (the marker image is on the plate's +z face; spawn pitch:=1.57 turns it to +x,
+#          the spawn yaw then rotates it, so the face normal is (cos(yaw), sin(yaw)))
+#
+# Layout (top view, all markers face into the field):
+#
+#   m07         m00          m01
+#   +--------------------------+
+#   |                          |
+#   m06          +           m02
+#   |                          |
+#   +--------------------------+
+#   m05         m04          m03
+#
+
+frame_id: "map"
+covariance: [0.0001, 0.0001, 0.0, 0.0, 0.0, 0.0025]  # sigma x, y: 0.01 m, sigma yaw: 0.05 rad
+
+markers:
+  # top wall (y = +0.95), facing -y
+  - {id:  0, x:  0.00, y:  0.95, z: 0.08, yaw: -1.57,  pitch: 1.57}
+  # example: marker 1 overrides the default covariance (sigma x, y: 0.02 m, sigma yaw: 0.1 rad)
+  - {id:  1, x:  1.45, y:  0.95, z: 0.08, yaw: -1.57,  pitch: 1.57, covariance: [0.0004, 0.0004, 0.0, 0.0, 0.0, 0.01]}
+  # right wall (x = +1.55), facing -x
+  - {id:  2, x:  1.55, y:  0.00, z: 0.08, yaw:  3.14,  pitch: 1.57}
+  # bottom wall (y = -0.95), facing +y
+  - {id:  3, x:  1.45, y: -0.95, z: 0.08, yaw:  1.57,  pitch: 1.57}
+  - {id:  4, x:  0.00, y: -0.95, z: 0.08, yaw:  1.57,  pitch: 1.57}
+  - {id:  5, x: -1.45, y: -0.95, z: 0.08, yaw:  1.57,  pitch: 1.57}
+  # left wall (x = -1.55), facing +x
+  - {id:  6, x: -1.55, y:  0.00, z: 0.08, yaw:  0.00,  pitch: 1.57}
+  # top wall (y = +0.95), facing -y
+  - {id:  7, x: -1.45, y:  0.95, z: 0.08, yaw: -1.57,  pitch: 1.57}

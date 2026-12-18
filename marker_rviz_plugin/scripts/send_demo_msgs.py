@@ -8,7 +8,7 @@ Topics:
 and the tf map -> base_link.
 
   ros2 run marker_rviz_plugin send_demo_msgs.py
-  rviz2 -d $(ros2 pkg prefix marker_rviz_plugin)/share/marker_rviz_plugin/rviz/demo_config.rviz
+  rviz2 -d $(ros2 pkg prefix marker_rviz_plugin)/share/marker_rviz_plugin/config/rviz/demo.rviz
 """
 
 from math import cos, pi, sin
