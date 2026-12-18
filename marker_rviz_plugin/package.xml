@@ -2,12 +2,13 @@
 <?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
 <package format="3">
   <name>marker_rviz_plugin</name>
-  <version>0.1.0</version>
+  <version>0.0.8</version>
   <description>The marker_rviz_plugin package contains RViz2 plugins to visualize messages of the marker_msgs package.</description>
   <maintainer email="markus.bader@tuwien.ac.at">Markus Bader</maintainer>
-  <license>BSD-3-Clause</license>
+  <license>BSD-2-Clause</license>
 
-  <url type="repository">https://github.com/tuw-robotics/marker_rviz_plugins</url>
+  <url type="repository">https://github.com/tuw-robotics/marker_msgs</url>
+  <url type="bugtracker">https://github.com/tuw-robotics/marker_msgs/issues</url>
   <author>Markus Bader</author>
   <author>Lukas Pfeifhofer</author>
   <author>Markus Macsek</author>

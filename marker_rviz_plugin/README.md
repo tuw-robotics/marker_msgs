@@ -1,4 +1,4 @@
-# marker_viz_plugin
+# marker_rviz_plugin
 RViz2 (ROS 2 lyrical) plugins to visualize marker_msgs: MarkerDetection, MarkerWithCovarianceStamped and MarkerWithCovarianceArray.
 
 ```bash

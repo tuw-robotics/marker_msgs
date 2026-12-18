@@ -1,5 +1,5 @@
 # marker_msgs
-ROS message to discribe detected marker and the sensor. The https://github.com/tuw-robotics/marker_rviz_plugin can be used for visualization. 
+ROS message to discribe detected marker and the sensor. The [marker_rviz_plugin](../marker_rviz_plugin) package in this repository can be used for visualization. 
 
 ## Overview
 
@@ -13,5 +13,5 @@ used to describe a trained or known combination of markers.
 ## Visualization
 
 With the help of the
-[tuw-robotics/marker_rviz_plugin](https://github.com/tuw-robotics/marker_rviz_plugin)
+[marker_rviz_plugin](../marker_rviz_plugin) package
 the msgs can be visualized in rviz.
