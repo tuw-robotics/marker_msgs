@@ -1,4 +1,10 @@
 # marker_msgs
+
+> [!IMPORTANT]
+> **This repository is no longer maintained.** For ROS 2, `marker_msgs` moved into the multi-package repository
+> [tuw-robotics/tuw_marker](https://github.com/tuw-robotics/tuw_marker).
+> Please use and report issues there. The ROS 1 branches stay here unchanged.
+
 ROS message to discribe detected marker and the sensor. The https://github.com/tuw-robotics/marker_rviz_plugin can be used for visualization. 
 
 ## Overview
